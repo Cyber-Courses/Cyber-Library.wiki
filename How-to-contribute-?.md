@@ -41,6 +41,8 @@ We appreciate your interest in contributing to the Cyber Library! Here’s how t
 6. **Open a Pull Request (PR)**
     - Open a **Pull Request** from your branch to the `development` branch in the main repository.
 
+## Need help ?
+
 For more information, you can reach out via our [Discord server](https://discord.gg/DWfu64dY) or use any of the following references:
 * [How to fork a repo](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo)
 * [How to create a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
