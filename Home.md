@@ -1,4 +1,4 @@
-The **Cyber-Library** is an open-source project dedicated to creating a comprehensive resource for cybersecurity enthusiasts and professionals. Our mission is to provide accessible, high-quality content that covers a wide range of cybersecurity topics.
+The **Cyber Library** is an open-source project dedicated to creating a comprehensive resource for cybersecurity enthusiasts and professionals. Our mission is to provide accessible, high-quality content that covers a wide range of cybersecurity topics.
 
 ## 📚 Get Started
 
