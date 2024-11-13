@@ -9,7 +9,7 @@ The **Cyber-Library** is an open-source project dedicated to creating a comprehe
 
 ## 🌐 Join the Community
 
-- [Discord Server](https://discord.gg/DWfu64dY)
+- [Discord Server](https://discord.gg/a9XwRKxdHf)
 - [GitHub Repository](https://github.com/cyber-courses/cyber-library)
 
 ---
