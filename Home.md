@@ -4,7 +4,7 @@ The **Cyber-Library** is an open-source project dedicated to creating a comprehe
 
 * [How to Contribute](https://github.com/Cyber-Courses/Cyber-Library/wiki/How-to-contribute-%3F)
 * [How to improve the content](https://github.com/Cyber-Courses/Cyber-Library/wiki/How-to-Improve-the-content-%3F)
-* [Philosophy of the Content](Philosophy-of-the-Content)
+* [Philosophy of the Content](https://github.com/Cyber-Courses/Cyber-Library/wiki/Philosophy-of-the-Content)
 * [Content Roadmap](Content-Roadmap)
 * [Writing Style Guide](Writing-Style)
 
