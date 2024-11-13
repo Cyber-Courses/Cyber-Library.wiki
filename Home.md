@@ -8,6 +8,7 @@ The **Cyber Library** is an open-source project dedicated to creating a comprehe
 * [Why and How to Create an Issue](https://github.com/Cyber-Courses/Cyber-Library/wiki/Why-and-How-to-Create-an-Issue)
 * [Writing Style Guide](https://github.com/Cyber-Courses/Cyber-Library/wiki/Writing-Style-Guide)
 * [Internationalization (i18n)](https://github.com/Cyber-Courses/Cyber-Library/wiki/Internationalization-(i18n))
+* [File Structure](https://github.com/Cyber-Courses/Cyber-Library/wiki/File-Structure)
 
 ## 🌐 Join the Community
 
