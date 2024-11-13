@@ -1,0 +1,40 @@
+We welcome contributions from everyone! Here’s how to get started with contributing:
+
+## Steps to Contribute:
+
+1. **Fork the Repository**
+    - Navigate to the top right of this repository and click the **Fork** button to create a copy in your GitHub account.
+
+2. **Clone Your Fork**
+    - Clone the repository to your local machine using the following command:
+      ```bash
+      git clone https://github.com/yourusername/cyber-library.git
+      cd cyber-library
+      ```
+
+3. **Create a New Branch from `development`**
+    - Before making any changes, create a new branch from `development`:
+      ```bash
+      git checkout -b content/<subject> origin/development
+      ```
+
+4. **Make Your Changes**
+    - Add or modify markdown files as necessary.
+
+5. **Commit and Push Your Changes**
+    - Stage and commit your changes:
+      ```bash
+      git add .
+      git commit -m "Add/update [topic]"
+      ```
+    - Push your changes to your forked repository:
+      ```bash
+      git push origin your-branch-name
+      ```
+
+6. **Open a Pull Request (PR)**
+    - Open a **Pull Request** from your branch to the `development` branch in the main repository.
+
+For more information, you can reach out via our [Discord server](https://discord.gg/DWfu64dY) or use any of the following references:
+* https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo
+* https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork
