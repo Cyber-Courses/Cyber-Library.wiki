@@ -1,3 +1,17 @@
-Welcome to the Cyber Library collaboration guide! This Wiki provides all the information you need to contribute, understand our branching strategy, and get involved in the community.
+The **Cyber-Library** is an open-source project dedicated to creating a comprehensive resource for cybersecurity enthusiasts and professionals. Our mission is to provide accessible, high-quality content that covers a wide range of cybersecurity topics.
 
-1. [How to contribute ?](https://github.com/Cyber-Courses/Cyber-Library/wiki/How-to-contribute-%3F)
+## 📚 Get Started
+
+- [How to Contribute](How-to-Contribute)
+- [Philosophy of the Content](Philosophy-of-the-Content)
+- [Content Roadmap](Content-Roadmap)
+- [Writing Style Guide](Writing-Style)
+
+## 🌐 Join the Community
+
+- [Discord Server](https://discord.gg/DWfu64dY)
+- [GitHub Repository](https://github.com/cyber-courses/cyber-library)
+
+---
+
+We welcome contributions from everyone! Whether you're a seasoned professional or new to cybersecurity, your input helps make this resource valuable for the entire community.
