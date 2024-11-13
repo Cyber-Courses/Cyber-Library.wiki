@@ -1,4 +1,4 @@
-We appreciate your interest in contributing to the Cyber-Library! Here’s how to get started with contributing:
+We appreciate your interest in contributing to the Cyber Library! Here’s how to get started with contributing:
 
 ## Prerequisites
 
