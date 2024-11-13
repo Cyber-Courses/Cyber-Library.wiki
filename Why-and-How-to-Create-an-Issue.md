@@ -1,5 +1,3 @@
-# Why and How to Create an Issue
-
 Creating an issue is a crucial way to contribute, even if you're not submitting content.
 
 ## When to Create an Issue
