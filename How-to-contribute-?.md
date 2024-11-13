@@ -1,4 +1,12 @@
-We welcome contributions from everyone! Here’s how to get started with contributing:
+We appreciate your interest in contributing to the Cyber-Library! Here’s how to get started with contributing:
+
+## Prerequisites
+
+- **Git** installed on your local machine.
+- A **GitHub** account.
+- Familiarity with **Markdown**.
+
+## Contribution Steps
 
 1. **Fork the Repository**
     - Navigate to the top right of this repository and click the **Fork** button to create a copy in your GitHub account.
@@ -6,14 +14,14 @@ We welcome contributions from everyone! Here’s how to get started with contrib
 2. **Clone Your Fork**
     - Clone the repository to your local machine using the following command:
       ```bash
-      git clone https://github.com/yourusername/cyber-library.git
+      git clone https://github.com/<yourusername>/cyber-library.git
       cd cyber-library
       ```
 
 3. **Create a New Branch from `development`**
     - Before making any changes, create a new branch from `development`:
       ```bash
-      git checkout -b content/<subject> origin/development
+      git checkout -b <branch_name> origin/development
       ```
 
 4. **Make Your Changes**
