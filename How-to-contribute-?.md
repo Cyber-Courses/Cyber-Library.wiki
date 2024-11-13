@@ -1,7 +1,5 @@
 We welcome contributions from everyone! Here’s how to get started with contributing:
 
-## Steps to Contribute:
-
 1. **Fork the Repository**
     - Navigate to the top right of this repository and click the **Fork** button to create a copy in your GitHub account.
 
