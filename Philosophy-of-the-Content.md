@@ -21,7 +21,7 @@ To provide an accessible, comprehensive, and reliable cybersecurity resource for
 
 - **Well-Researched**: Content should be based on credible sources.
 - **Clear and Concise**: Write in a way that is easy to understand.
-- **Consistent Style**: Adhere to the [Writing Style Guide](Writing-Style).
+- **Consistent Style**: Adhere to the [Writing Style Guide](https://github.com/Cyber-Courses/Cyber-Library/wiki/Writing-Style-Guide).
 
 ---
 
