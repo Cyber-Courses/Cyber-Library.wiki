@@ -12,6 +12,13 @@ Consistency in writing style ensures a seamless reading experience.
 - **Lists**: Use bullet points or numbers for lists.
 - **Code Blocks**: Use backticks for inline code and triple backticks for code blocks.
 
+## Page heading and title
+
+The website shows the full breadcrumb and sidebar for every page, so the heading should name **only the page's own topic** — never repeat a parent category.
+
+- **`#` heading (H1)**: the page's own concept, as it reads after the breadcrumb. Under `.../injection/command/argument/`, write `# Parameter manipulation`, **not** `# Argument injection / parameter manipulation`. Under `.../database/orm/django-orm/`, write `# Raw SQL injection`, **not** `# Django raw SQL injection`.
+- **Frontmatter `title`**: this is the SEO `<title>` (used by search engines and link previews), not the on-page heading. Keep it descriptive and keyword-rich — it *may* include the framework or category (e.g. `Django ORM raw SQL injection: raw() and cursor string building`).
+
 ## Language Guidelines
 
 - **Terminology**: Use standard cybersecurity terms.
