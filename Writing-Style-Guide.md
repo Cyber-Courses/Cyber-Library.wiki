@@ -24,6 +24,8 @@ The website shows the full breadcrumb and sidebar for every page, so the heading
 - **Terminology**: Use standard cybersecurity terms.
 - **Acronyms**: Define acronyms upon first use.
 - **Grammar and Spelling**: Use American English spelling and grammar rules.
+- **No em dashes**: Do not use em dashes (`—`) in prose. Use commas, parentheses, colons, or separate sentences instead. Em dashes are allowed only inside code or payloads when syntactically required.
+- **No CVE identifiers**: Teach the vulnerability class and the affected API or behavior, not specific `CVE-YYYY-NNNNN` references.
 
 ## Accessibility
 
